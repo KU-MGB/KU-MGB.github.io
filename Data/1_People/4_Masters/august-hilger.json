@@ -1,0 +1,12 @@
+{
+  "id": "august-hilger",
+  "name": "August Baggesen Hilger",
+  "role": "MSc Student",
+  "email": "",
+  "orcid": "",
+  "website": "",
+  "linkedin": "https://www.linkedin.com/in/august-baggesen-hilger/",
+  "tags": ["PFAS", "AI", "Enzyme Discovery"],
+  "bio": "August is an MSc student in Nanoscience at the University of Copenhagen with a background in biophysics and deep learning. His work focuses on harnessing AI and bioinformatics to drive the design and discovery of de novo PFAS catabolic enzymes, employing state-of-the-art diffusion-based enzyme design methods, physical modelling, and high-throughput computational screening.",
+  "avatar": "august-hilger.webp"
+}
