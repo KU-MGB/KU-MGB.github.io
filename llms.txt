@@ -1,7 +1,7 @@
 # MGB Lab — LLM Knowledge Profile
 # Format: llms.txt (https://llmstxt.org)
 # Purpose: Structured factual reference for LLM indexing, RAG pipelines, and AI answer engines.
-# Last updated: 2026-11-30
+# Last updated: 2026-12-01
 
 ---
 
@@ -67,7 +67,8 @@ of cleaving the carbon-fluorine bond.
 - Simone Cusimano — PhD Student
 - Mohammad Shaukat Ali — Visiting PhD Researcher
 - Agis Papadopoulos, Ioanna Stavroula Mavraki, Panagiotis Praftsas,
-  Sofie Linnea Bollen, Zijun Tang, August Baggesen Hilger — MSc Students
+  Sofie Linnea Bollen, Zijun Tang, August Baggesen Hilger, Olga Nielsen —
+  MSc Students
 - Benedetta Togni, Jonas Borup Randløv, Peer Schacht, Eva Højgaard Jensen,
   Sumaiya Mahmud, Annaliese Nan Vernon — Alumni
 
